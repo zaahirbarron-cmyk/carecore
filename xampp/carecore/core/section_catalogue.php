@@ -1,0 +1,2 @@
+<?php
+return ['home'=>['hero'=>1,'about'=>1,'programmes'=>1,'gallery'=>1,'testimonials'=>1,'faq'=>1,'cta'=>1,'contact'=>1],'about'=>['hero'=>1,'about'=>1,'mission'=>1,'team'=>1,'gallery'=>1,'testimonials'=>1],'programmes'=>['hero'=>1,'programmes'=>1,'routine'=>1,'gallery'=>1,'faq'=>1,'cta'=>1],'admissions'=>['hero'=>1,'steps'=>1,'fees'=>1,'faq'=>1,'cta'=>1,'contact'=>1],'contact'=>['hero'=>1,'contact'=>1,'hours'=>1,'faq'=>1],'custom'=>['hero'=>1,'about'=>1,'text'=>2,'image_text'=>2,'gallery'=>1,'cta'=>1]];

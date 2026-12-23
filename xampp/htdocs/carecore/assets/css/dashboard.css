@@ -1,0 +1,12 @@
+:root{--primary:#2563eb;--secondary:#0f766e;--accent:#f59e0b;--background:#f8fafc;--text:#1f2937;--radius:16px}
+body{background:var(--background);color:var(--text);font-family:system-ui,sans-serif}
+.sidebar{min-height:100vh;background:#0f172a;color:#e2e8f0;position:sticky;top:0}
+.sidebar .brand{font-size:1.25rem;font-weight:800;color:#fff}
+.sidebar .nav-link{color:#cbd5e1;border-radius:10px;padding:.55rem .85rem;margin-bottom:.2rem}
+.sidebar .nav-link:hover,.sidebar .nav-link.active{background:var(--primary);color:#fff}
+.sidebar .nav-heading{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;margin:1.1rem 0 .4rem}
+.topbar{background:#fff;border-bottom:1px solid #e5e7eb;padding:1rem 1.5rem;position:sticky;top:0;z-index:10}
+.card{border:0;border-radius:var(--radius);box-shadow:0 1px 3px rgba(15,23,42,.08)}
+.btn-primary{background:var(--primary);border-color:var(--primary)}
+.stat-number{font-size:1.8rem;font-weight:800;line-height:1}
+@media(max-width:991.98px){.sidebar{width:280px;min-height:100vh}.sidebar .btn-close{filter:invert(1)}}
